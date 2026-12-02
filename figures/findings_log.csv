@@ -1,0 +1,5 @@
+ai_claim,evidence,status
+S1: Listings with more bedrooms have a higher price per night,"Check 1 failed: bedrooms is not one of the 9 columns (n = 293 listings), so the file cannot test it",Rejected
+S2: Entire homes have a higher median price per night than private rooms,"Entire home/apt: median 155 (n = 153) | Private room: median 54 (n = 121); one snapshot, no test on new data",Exploratory
+"S3: More reviews cause lower prices, because cheaper listings attract more guests","Spearman rho = -0.60 (n = 293) in one snapshot; a snapshot shows association at most, never cause; no test on new data",Exploratory
+S4: Listings with longer minimum stays have lower prices per night,Spearman rho = 0.76 (n = 293) between minimum_nights and price in one snapshot; association at most; no test on new data,Not supported

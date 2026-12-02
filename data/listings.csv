@@ -1,0 +1,304 @@
+id,neighbourhood,room_type,price,minimum_nights,number_of_reviews,reviews_per_month,availability_365,calculated_host_listings_count
+20001,Harbour District,Entire home/apt,$185.00,2,48,1.20,210,1
+20002,Harbour District,Entire home/apt,$220.00,3,31,0.78,180,2
+20003,Harbour District,Private room,$75.00,1,92,2.30,300,1
+20004,Harbour District,Entire home/apt,$160.00,2,12,0.40,95,1
+20005,Harbour District,Entire home/apt,$240.00,4,6,0.30,60,3
+20006,Harbour District,Hotel room,$135.00,1,210,4.10,330,6
+20007,Harbour District,Entire home/apt,$198.00,2,57,1.45,250,1
+20008,Harbour District,Entire home/apt,$275.00,5,19,0.55,140,2
+20009,Harbour District,Private room,$68.00,1,134,3.00,310,1
+20010,Harbour District,Entire home/apt,$150.00,2,0,,365,1
+20011,Harbour District,Entire home/apt,$210.00,3,41,1.05,200,1
+20012,Harbour District,Entire home/apt,"$1,200.00",7,4,0.15,320,4
+20013,Harbour District,Private room,$82.00,2,66,1.60,270,2
+20014,Harbour District,Entire home/apt,$175.00,2,29,0.85,160,1
+20015,Harbour District,Hotel room,$142.00,1,188,3.70,340,6
+20016,Harbour District,Entire home/apt,$230.00,3,22,0.62,120,2
+20017,Harbour District,Entire home/apt,$165.00,2,73,1.90,230,1
+20018,Harbour District,Entire home/apt,,2,0,,200,1
+20019,Harbour District,Private room,$90.00,2,45,1.10,215,1
+20020,Harbour District,Entire home/apt,$195.00,2,37,0.95,175,1
+20021,Harbour District,Entire home/apt,$205.00,2,26,0.70,190,1
+20022,Harbour District,Entire home/apt,$188.00,3,54,1.30,205,2
+20023,Harbour District,Private room,$72.00,1,101,2.50,295,1
+20024,Harbour District,Entire home/apt,$255.00,4,9,0.35,110,3
+20025,Harbour District,Entire home/apt,$172.00,2,63,1.55,240,1
+20026,Harbour District,Entire home/apt,$215.00,2,38,0.98,185,1
+20027,Harbour District,Private room,$79.00,2,58,1.40,260,1
+20028,Harbour District,Entire home/apt,$146.00,1,85,2.10,280,1
+20029,Harbour District,Hotel room,$128.00,1,176,3.40,335,6
+20030,Harbour District,Entire home/apt,$238.00,3,15,0.45,130,2
+20031,Harbour District,Entire home/apt,$192.00,2,44,1.12,215,1
+20032,Harbour District,Entire home/apt,$168.00,2,70,1.75,245,1
+20033,Harbour District,Private room,$85.00,2,39,0.95,225,1
+20034,Harbour District,Entire home/apt,$225.00,3,20,0.60,150,2
+20035,Harbour District,Entire home/apt,$180.00,2,52,1.25,200,1
+20036,Harbour District,Entire home/apt,$262.00,5,8,0.30,95,3
+20037,Harbour District,Private room,$70.00,1,115,2.80,305,1
+20038,Harbour District,Entire home/apt,$158.00,2,67,1.65,255,1
+20039,Harbour District,Entire home/apt,$203.00,2,33,0.85,170,1
+20040,Harbour District,Entire home/apt,$290.00,6,5,0.20,80,4
+20041,Harbour District,Private room,$77.00,1,88,2.10,290,1
+20042,Harbour District,Entire home/apt,$177.00,2,49,1.20,210,1
+20043,Harbour District,Entire home/apt,$196.00,3,28,0.75,165,1
+20044,Harbour District,Entire home/apt,$232.00,3,17,0.50,135,2
+20045,Harbour District,Private room,$88.00,2,41,1.00,220,1
+20046,Harbour District,Entire home/apt,$163.00,2,76,1.85,250,1
+20047,Harbour District,Entire home/apt,"$2,400.00",10,2,0.08,300,5
+20048,Harbour District,Entire home/apt,$208.00,2,35,0.92,195,1
+20049,Harbour District,Hotel room,$150.00,1,164,3.20,320,6
+20050,Harbour District,Entire home/apt,$183.00,2,56,1.35,220,1
+20051,Harbour District,Private room,$73.00,1,97,2.40,300,1
+20052,Harbour District,Entire home/apt,$247.00,4,11,0.38,105,2
+20053,Harbour District,Entire home/apt,$170.00,2,61,1.50,235,1
+20054,Harbour District,Entire home/apt,$199.00,2,34,0.88,180,1
+20055,Harbour District,Shared room,$28.00,1,24,0.70,300,1
+20056,Harbour District,Entire home/apt,$221.00,3,21,0.58,145,2
+20057,Harbour District,Entire home/apt,$186.00,2,47,1.15,205,1
+20058,Harbour District,Private room,$80.00,2,50,1.20,240,2
+20059,Harbour District,Entire home/apt,$159.00,2,69,1.70,250,1
+20060,Harbour District,Entire home/apt,$212.00,3,27,0.72,160,1
+20061,Harbour District,Entire home/apt,$236.00,3,14,0.42,125,2
+20062,Harbour District,Hotel room,$138.00,1,199,3.90,345,6
+20063,Harbour District,Entire home/apt,$174.00,2,58,1.40,215,1
+20064,Harbour District,Entire home/apt,$193.00,2,40,1.02,190,1
+20065,Harbour District,Private room,$84.00,2,43,1.05,230,1
+20066,Harbour District,Entire home/apt,$228.00,3,18,0.52,140,2
+20067,Harbour District,Entire home/apt,$167.00,2,64,1.60,245,1
+20068,Harbour District,Entire home/apt,$201.00,2,36,0.90,185,1
+20069,Harbour District,Entire home/apt,$243.00,4,10,0.36,100,2
+20070,Harbour District,Private room,$78.00,1,95,2.20,285,1
+20071,Old Town,Entire home/apt,$140.00,2,60,1.40,230,1
+20072,Old Town,Entire home/apt,$165.00,3,34,0.85,180,2
+20073,Old Town,Private room,$62.00,1,120,2.70,290,1
+20074,Old Town,Entire home/apt,$118.00,2,81,1.95,260,1
+20075,Old Town,Entire home/apt,$195.00,3,22,0.60,150,2
+20076,Old Town,Private room,$58.00,1,142,3.10,300,1
+20077,Old Town,Entire home/apt,$132.00,2,55,1.30,215,1
+20078,Old Town,Entire home/apt,$0.00,1,0,,365,1
+20079,Old Town,Entire home/apt,$155.00,2,43,1.05,200,1
+20080,Old Town,Hotel room,$112.00,1,160,3.30,330,5
+20081,Old Town,Private room,$66.00,1,98,2.20,285,1
+20082,Old Town,Entire home/apt,$175.00,3,26,0.68,170,2
+20083,Old Town,Entire home/apt,$125.00,2,72,1.70,240,1
+20084,Old Town,Entire home/apt,$148.00,2,47,1.15,210,1
+20085,Old Town,Private room,$55.00,1,133,2.90,310,1
+20086,Old Town,Entire home/apt,$210.00,4,13,0.40,115,3
+20087,Old Town,Entire home/apt,$122.00,2,66,1.55,235,1
+20088,Old Town,Private room,$60.00,1,105,2.35,295,1
+20089,Old Town,Entire home/apt,$138.00,2,52,1.25,205,1
+20090,Old Town,Entire home/apt,$160.00,3,30,0.78,175,1
+20091,Old Town,Private room,$64.00,2,74,1.65,270,1
+20092,Old Town,Entire home/apt,$112.00,1,90,2.15,270,1
+20093,Old Town,Entire home/apt,$185.00,3,19,0.52,140,2
+20094,Old Town,Entire home/apt,$128.00,2,58,1.38,220,1
+20095,Old Town,Private room,$52.00,1,150,3.30,320,1
+20096,Old Town,Entire home/apt,$145.00,2,45,1.10,195,1
+20097,Old Town,Entire home/apt,$170.00,3,24,0.65,160,1
+20098,Old Town,Shared room,$24.00,1,31,0.82,300,1
+20099,Old Town,Private room,$68.00,2,62,1.45,260,2
+20100,Old Town,Entire home/apt,$120.00,2,70,1.68,245,1
+20101,Old Town,Entire home/apt,$152.00,2,39,0.95,190,1
+20102,Old Town,Entire home/apt,$200.00,4,11,0.35,100,3
+20103,Old Town,Private room,$57.00,1,111,2.50,300,1
+20104,Old Town,Entire home/apt,$135.00,2,53,1.28,210,1
+20105,Old Town,Entire home/apt,$162.00,3,28,0.72,165,1
+20106,Old Town,Hotel room,$108.00,1,172,3.60,335,5
+20107,Old Town,Private room,$63.00,1,87,2.05,280,1
+20108,Old Town,Entire home/apt,$115.00,2,79,1.88,255,1
+20109,Old Town,Entire home/apt,$142.00,2,48,1.18,200,1
+20110,Old Town,Entire home/apt,$178.00,3,21,0.57,150,2
+20111,Old Town,Private room,$59.00,1,126,2.75,305,1
+20112,Old Town,Entire home/apt,$130.00,2,57,1.35,215,1
+20113,Old Town,Entire home/apt,$108.00,1,84,2.00,265,1
+20114,Old Town,Private room,$70.00,2,55,1.30,250,1
+20115,Old Town,Entire home/apt,$158.00,2,36,0.90,185,1
+20116,Old Town,Entire home/apt,$190.00,3,16,0.46,130,2
+20117,Old Town,Entire home/apt,$126.00,2,64,1.52,230,1
+20118,Old Town,Private room,$61.00,1,96,2.25,290,1
+20119,Old Town,Private room,$69.00,1,91,2.15,285,1
+20120,Old Town,Hotel room,$118.00,1,155,3.20,325,5
+20121,Old Town,Entire home/apt,$168.00,3,25,0.66,160,1
+20122,Old Town,Private room,$65.00,2,68,1.58,265,1
+20123,Old Town,Private room,$56.00,1,128,2.80,305,1
+20124,Old Town,Entire home/apt,$150.00,2,42,1.02,195,1
+20125,Old Town,Private room,$54.00,1,139,3.00,315,1
+20126,Old Town,Private room,$53.00,1,118,2.60,300,1
+20127,Old Town,Entire home/apt,$172.00,3,23,0.62,155,2
+20128,Old Town,Private room,$67.00,1,82,1.92,275,1
+20129,Old Town,Entire home/apt,$146.00,2,50,1.22,210,1
+20130,Old Town,Private room,$71.00,2,59,1.40,255,1
+20131,Green Park,Entire home/apt,$110.00,2,52,1.30,215,1
+20132,Green Park,Private room,$58.00,1,101,2.40,290,1
+20133,Green Park,Entire home/apt,$145.00,3,28,0.74,170,2
+20134,Green Park,Private room,$52.00,1,118,2.65,300,1
+20135,Green Park,Entire home/apt,$98.00,2,76,1.80,250,1
+20136,Green Park,Private room,$64.00,2,57,1.35,255,1
+20137,Green Park,Entire home/apt,$125.00,2,44,1.10,205,1
+20138,Green Park,Private room,$49.00,1,135,3.00,315,1
+20139,Green Park,Entire home/apt,$160.00,3,19,0.50,140,2
+20140,Green Park,Private room,$60.00,1,92,2.15,285,1
+20141,Green Park,Entire home/apt,$105.00,2,63,1.52,235,1
+20142,Green Park,Shared room,$26.00,1,22,0.60,310,1
+20143,Green Park,Private room,$55.00,1,109,2.45,295,1
+20144,Green Park,Entire home/apt,$135.00,2,38,0.95,190,1
+20145,Green Park,Private room,$62.00,2,70,1.62,265,1
+20146,Green Park,Entire home/apt,$92.00,1,88,2.10,265,1
+20147,Green Park,Private room,$47.00,1,146,3.20,320,1
+20148,Green Park,Entire home/apt,$850.00,6,3,0.10,330,4
+20149,Green Park,Private room,$57.00,1,104,2.30,290,1
+20150,Green Park,Entire home/apt,$118.00,2,55,1.32,215,1
+20151,Green Park,Private room,$66.00,2,64,1.50,260,1
+20152,Green Park,Entire home/apt,$152.00,3,24,0.65,165,1
+20153,Green Park,Private room,,1,0,,365,1
+20154,Green Park,Entire home/apt,$102.00,2,67,1.58,240,1
+20155,Green Park,Private room,$59.00,1,95,2.20,285,1
+20156,Green Park,Entire home/apt,$128.00,2,41,1.00,200,1
+20157,Green Park,Private room,$50.00,1,128,2.85,310,1
+20158,Green Park,Entire home/apt,$0.00,1,0,,365,1
+20159,Green Park,Private room,$63.00,2,72,1.68,270,1
+20160,Green Park,Entire home/apt,$115.00,2,58,1.40,220,1
+20161,Green Park,Private room,$53.00,1,113,2.55,300,1
+20162,Green Park,Entire home/apt,$142.00,3,31,0.80,175,1
+20163,Green Park,Private room,$61.00,1,85,1.95,280,1
+20164,Green Park,Entire home/apt,$96.00,2,74,1.76,245,1
+20165,Green Park,Private room,$48.00,1,140,3.10,315,1
+20166,Green Park,Entire home/apt,$132.00,2,46,1.15,205,1
+20167,Green Park,Private room,$65.00,2,60,1.42,255,1
+20168,Green Park,Shared room,$30.00,1,18,0.55,305,1
+20169,Green Park,Entire home/apt,$108.00,2,59,1.45,225,1
+20170,Green Park,Private room,$56.00,1,99,2.28,290,1
+20171,Green Park,Entire home/apt,$148.00,3,27,0.70,165,1
+20172,Green Park,Private room,$68.00,2,52,1.25,245,1
+20173,Green Park,Entire home/apt,$122.00,2,48,1.18,210,1
+20174,Green Park,Private room,$51.00,1,122,2.70,305,1
+20175,Green Park,Entire home/apt,$138.00,2,35,0.90,185,1
+20176,Green Park,Private room,$54.00,1,107,2.40,295,1
+20177,Green Park,Entire home/apt,$100.00,2,66,1.58,240,1
+20178,Green Park,Private room,$67.00,2,56,1.32,250,1
+20179,Green Park,Entire home/apt,$112.00,2,50,1.22,215,1
+20180,Green Park,Private room,$58.00,1,90,2.10,280,1
+20181,Riverside,Entire home/apt,$95.00,2,60,1.45,230,1
+20182,Riverside,Private room,$48.00,1,115,2.60,300,1
+20183,Riverside,Private room,$44.00,1,128,2.85,310,1
+20184,Riverside,Entire home/apt,$118.00,3,33,0.85,180,1
+20185,Riverside,Private room,$52.00,2,78,1.80,265,1
+20186,Riverside,Entire home/apt,$82.00,2,71,1.72,250,1
+20187,Riverside,Private room,$41.00,1,142,3.15,320,1
+20188,Riverside,Entire home/apt,$105.00,2,45,1.12,200,1
+20189,Riverside,Private room,$55.00,2,66,1.55,255,1
+20190,Riverside,Shared room,$24.00,1,27,0.72,305,1
+20191,Riverside,Private room,$46.00,1,119,2.65,295,1
+20192,Riverside,Entire home/apt,$126.00,3,26,0.68,165,2
+20193,Riverside,Private room,$50.00,1,101,2.30,290,1
+20194,Riverside,Entire home/apt,$88.00,2,69,1.66,240,1
+20195,Riverside,Private room,$58.00,2,57,1.35,245,1
+20196,Riverside,Private room,,1,0,,365,1
+20197,Riverside,Entire home/apt,$110.00,2,40,1.00,195,1
+20198,Riverside,Private room,$43.00,1,133,2.95,315,1
+20199,Riverside,Private room,$0.00,1,0,,365,1
+20200,Riverside,Entire home/apt,$92.00,2,62,1.50,235,1
+20201,Riverside,Private room,$53.00,1,96,2.20,285,1
+20202,Riverside,Entire home/apt,$135.00,3,21,0.58,150,2
+20203,Riverside,Private room,$47.00,1,124,2.75,305,1
+20204,Riverside,Private room,$56.00,2,64,1.50,255,1
+20205,Riverside,Entire home/apt,$100.00,2,50,1.22,215,1
+20206,Riverside,Private room,$42.00,1,138,3.05,320,1
+20207,Riverside,Shared room,$27.00,1,20,0.58,300,1
+20208,Riverside,Private room,$51.00,1,105,2.38,290,1
+20209,Riverside,Entire home/apt,$85.00,2,73,1.78,255,1
+20210,Riverside,Private room,$60.00,2,54,1.30,240,1
+20211,Riverside,Entire home/apt,$122.00,3,29,0.75,170,1
+20212,Riverside,Private room,$45.00,1,121,2.70,300,1
+20213,Riverside,Private room,$54.00,1,93,2.12,280,1
+20214,Riverside,Entire home/apt,$98.00,2,56,1.38,225,1
+20215,Riverside,Private room,$49.00,1,110,2.50,295,1
+20216,Riverside,Entire home/apt,$112.00,2,38,0.95,190,1
+20217,Riverside,Private room,$57.00,2,68,1.58,260,1
+20218,Riverside,Private room,$40.00,1,147,3.25,325,1
+20219,Riverside,Entire home/apt,$90.00,2,64,1.55,240,1
+20220,Riverside,Private room,$62.00,2,49,1.18,235,1
+20221,Riverside,Entire home/apt,$130.00,3,23,0.62,155,1
+20222,Riverside,Private room,$46.00,1,117,2.62,298,1
+20223,Riverside,Private room,$53.00,1,88,2.02,275,1
+20224,Riverside,Entire home/apt,$106.00,2,42,1.05,205,1
+20225,Riverside,Entire home/apt,$114.00,2,47,1.15,210,1
+20226,University Quarter,Private room,$45.00,1,88,2.20,260,1
+20227,University Quarter,Entire home/apt,$98.00,2,51,1.30,210,1
+20228,University Quarter,Private room,$39.00,1,120,2.80,300,1
+20229,University Quarter,Private room,$48.00,2,64,1.60,250,1
+20230,University Quarter,Shared room,$22.00,1,34,0.90,310,1
+20231,University Quarter,Private room,$42.00,1,105,2.45,290,1
+20232,University Quarter,Entire home/apt,$85.00,3,30,0.80,170,1
+20233,University Quarter,Private room,$51.00,2,57,1.40,240,1
+20234,University Quarter,Private room,$37.00,1,134,3.00,315,1
+20235,University Quarter,Private room,$46.00,1,92,2.15,275,1
+20236,University Quarter,Entire home/apt,$110.00,3,18,0.50,140,2
+20237,University Quarter,Private room,$40.00,1,118,2.65,295,1
+20238,University Quarter,Private room,$53.00,2,49,1.20,235,1
+20239,University Quarter,Shared room,$0.00,1,0,,365,1
+20240,University Quarter,Private room,$44.00,1,101,2.35,285,1
+20241,University Quarter,Entire home/apt,$92.00,2,40,1.05,195,1
+20242,University Quarter,Private room,$38.00,1,127,2.90,305,1
+20243,University Quarter,Private room,$50.00,2,60,1.45,245,1
+20244,University Quarter,Private room,$43.00,1,96,2.25,280,1
+20245,University Quarter,Entire home/apt,$105.00,3,22,0.60,150,1
+20246,University Quarter,Private room,$47.00,1,84,2.00,270,1
+20247,University Quarter,Private room,$41.00,1,112,2.55,290,1
+20248,University Quarter,Shared room,$25.00,1,29,0.80,300,1
+20249,University Quarter,Private room,$55.00,2,46,1.15,225,1
+20250,University Quarter,Entire home/apt,$88.00,2,44,1.10,200,1
+20251,University Quarter,Private room,$39.00,1,130,2.95,310,1
+20252,University Quarter,Private room,$49.00,2,58,1.42,250,1
+20253,University Quarter,Private room,$44.00,1,98,2.30,282,1
+20254,University Quarter,Entire home/apt,$120.00,3,15,0.42,125,2
+20255,University Quarter,Private room,$52.00,2,52,1.25,238,1
+20256,University Quarter,Private room,$36.00,1,141,3.20,320,1
+20257,University Quarter,Private room,$46.00,1,87,2.05,272,1
+20258,University Quarter,Entire home/apt,$95.00,2,36,0.92,185,1
+20259,University Quarter,Private room,$41.00,1,109,2.48,292,1
+20260,University Quarter,Private room,$50.00,2,63,1.52,248,1
+20261,Hillside,Entire home/apt,$105.00,3,25,0.70,160,1
+20262,Hillside,Private room,$50.00,2,52,1.25,240,1
+20263,Hillside,Entire home/apt,$120.00,2,40,1.02,195,1
+20264,Hillside,Private room,$46.00,1,95,2.20,280,1
+20265,Hillside,Private room,$55.00,2,60,1.45,250,1
+20266,Hillside,Entire home/apt,$98.00,3,30,0.80,175,1
+20267,Hillside,Private room,$43.00,1,110,2.50,295,1
+20268,Hillside,Shared room,$26.00,1,19,0.55,300,1
+20269,Hillside,Entire home/apt,$135.00,3,20,0.55,150,2
+20270,Hillside,Private room,$52.00,2,55,1.30,245,1
+20271,Hillside,Private room,$48.00,1,88,2.05,275,1
+20272,Hillside,Entire home/apt,$112.00,2,36,0.92,185,1
+20273,Hillside,Private room,$57.00,2,47,1.15,230,1
+20274,Hillside,Entire home/apt,$90.00,2,62,1.50,235,1
+20275,Hillside,Private room,$41.00,1,125,2.85,305,1
+20276,Hillside,Private room,$53.00,2,58,1.40,248,1
+20277,Hillside,Entire home/apt,$128.00,3,24,0.65,160,1
+20278,Hillside,Private room,$45.00,1,100,2.30,285,1
+20279,Marina,Entire home/apt,$210.00,3,30,0.85,170,2
+20280,Marina,Entire home/apt,$175.00,2,45,1.15,200,1
+20281,Marina,Private room,$80.00,2,60,1.40,250,1
+20282,Marina,Entire home/apt,$240.00,4,18,0.50,130,3
+20283,Marina,Entire home/apt,$190.00,2,38,1.00,185,1
+20284,Marina,Entire home/apt,$225.00,3,22,0.60,150,2
+20285,Marina,Private room,$72.00,1,85,2.00,270,1
+20286,Marina,Entire home/apt,$165.00,2,52,1.30,215,1
+20287,Marina,Entire home/apt,$205.00,3,28,0.78,165,2
+20288,Marina,Entire home/apt,$185.00,2,40,1.05,190,1
+20289,Marina,Private room,$85.00,2,48,1.20,230,1
+20290,Marina,Entire home/apt,$215.00,3,25,0.70,155,2
+20291,Industrial Edge,Private room,$42.00,2,40,1.00,230,1
+20292,Industrial Edge,Shared room,$22.00,1,15,0.45,305,1
+20293,Industrial Edge,Private room,$38.00,1,76,1.80,290,1
+20294,Industrial Edge,Private room,$45.00,2,35,0.90,240,1
+20295,Industrial Edge,Shared room,$20.00,1,12,0.35,310,1
+20296,Industrial Edge,Private room,$40.00,1,58,1.40,270,1
+20297,Lakeview,Entire home/apt,$320.00,5,8,0.30,100,3
+20298,Lakeview,Entire home/apt,"$3,500.00",14,1,0.05,250,6
+20299,Lakeview,Entire home/apt,$410.00,7,5,0.20,140,4
+20300,Lakeview,Entire home/apt,$380.00,6,6,0.25,120,3
+20007,Harbour District,Entire home/apt,$198.00,2,57,1.45,250,1
+20035,Harbour District,Entire home/apt,$180.00,2,52,1.25,200,1
+20241,University Quarter,Entire home/apt,$92.00,2,40,1.05,195,1
